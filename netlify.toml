@@ -1,27 +1,28 @@
 [build]
   publish = "."
 
+# SPA Redirect: Only redirect if the file doesn't exist.
+# This ensures index.tsx, App.tsx, etc., are served correctly.
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
-  force = true
 
 [[headers]]
   for = "/*.tsx"
   [headers.values]
-    Content-Type = "application/javascript"
+    Content-Type = "application/javascript; charset=utf-8"
+    Cache-Control = "no-cache"
 
 [[headers]]
   for = "/*.ts"
   [headers.values]
-    Content-Type = "application/javascript"
+    Content-Type = "application/javascript; charset=utf-8"
+    Cache-Control = "no-cache"
 
 [[headers]]
   for = "/*"
   [headers.values]
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    # Relaxed CSP for maximum compatibility with esm.sh and Gemini API
-    Content-Security-Policy = "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; img-src 'self' https: data:; font-src 'self' https: fonts.gstatic.com;"
+    Access-Control-Allow-Origin = "*"
