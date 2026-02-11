@@ -1,0 +1,7 @@
+{
+  "name": "T20 World Cup 2026 Live",
+  "description": "A premium, high-fidelity mobile experience for the ICC Men's T20 World Cup 2026, featuring live scores, expert AI analysis, and immersive UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
