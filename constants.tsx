@@ -1,5 +1,5 @@
 
-import { Match, MatchStatus, PlayerProfile, PlayerStats } from './types';
+import { Match, MatchStatus, PlayerProfile, PlayerStats } from './types.ts';
 
 export const COLORS = {
   primary: '#00175F',

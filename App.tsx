@@ -28,9 +28,9 @@ import {
   Info,
   ChevronUp
 } from 'lucide-react';
-import { MOCK_MATCHES, MOCK_BATTERS, MOCK_PLAYER_PROFILES } from './constants';
-import { MatchStatus, Match, PlayerProfile } from './types';
-import { getMatchAnalysis, getPlayerAIAnalysis } from './services/geminiService';
+import { MOCK_MATCHES, MOCK_BATTERS, MOCK_PLAYER_PROFILES } from './constants.tsx';
+import { MatchStatus, Match, PlayerProfile } from './types.ts';
+import { getMatchAnalysis, getPlayerAIAnalysis } from './services/geminiService.ts';
 
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'home' | 'matches' | 'table' | 'ai'>('home');

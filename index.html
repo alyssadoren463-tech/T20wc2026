@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -77,6 +78,10 @@
     body.light-theme .border-white\/5 { border-color: rgba(0, 0, 0, 0.05); }
     body.light-theme .border-white\/10 { border-color: rgba(0, 0, 0, 0.1); }
   </style>
+<script>
+  // Shim process for the browser environment to prevent Gemini SDK from crashing
+  window.process = window.process || { env: { API_KEY: "" } };
+</script>
 <script type="importmap">
 {
   "imports": {
